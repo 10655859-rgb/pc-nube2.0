@@ -1,0 +1,14 @@
+# Query: chromium
+# ContextLines: 1
+
+2 resultados - Archivos de 2
+
+README.md:
+  16  - 🖥️ Ubuntu XFCE completo en el navegador
+  17: - 🌐 Chromium preinstalado en español
+  18  - 📁 Gestor de archivos Thunar
+
+.devcontainer/setup.sh:
+  46      thunar \
+  47:     chromium \
+  48      --no-install-recommends
